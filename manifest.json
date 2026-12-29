@@ -1,0 +1,15 @@
+{
+  "name": "時間冒險｜目標追蹤",
+  "short_name": "時間冒險",
+  "description": "用目標、行動與每日打卡賺取並使用你的時間。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "lang": "zh-Hant",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
